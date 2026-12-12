@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Judu Arial";
+  src: local("Arial"), local("ArialMT");
+  unicode-range: U+0000-024F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF;
+}
+
+@font-face {
+  font-family: "Judu Times";
+  src: local("Times New Roman"), local("TimesNewRomanPSMT");
+  unicode-range: U+0000-024F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF;
+}
