@@ -1,0 +1,5 @@
+node_modules/
+dist/
+public/runtime/
+public/demo/judu-sample.pdf
+site/judu-reader-v9.html
